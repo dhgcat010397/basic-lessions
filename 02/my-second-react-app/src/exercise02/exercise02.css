@@ -1,13 +1,6 @@
-body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 0;
-  background-color: #1c1c1e;
-  color: #f4f4f4;
+.exercise02 {
   display: flex;
   justify-content: center;
-  align-items: center;
-  height: 100vh;
 }
 
 .action-btn {

@@ -49,7 +49,9 @@ function Exercise02() {
 
   return (
     <>
-      <section id="examples">{htmlContent}</section>
+      <section id="examples" className="exercise02">
+        {htmlContent}
+      </section>
     </>
   );
 }
