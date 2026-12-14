@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "./../App.css";
-import TabButton from "./../components/buttons/TabButton";
+import TabButton from "./Buttons/TabButton";
 
 function TabComponent({ data }) {
   const [activeTab, setActiveTab] = useState();

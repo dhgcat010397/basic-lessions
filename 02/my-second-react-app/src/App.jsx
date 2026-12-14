@@ -1,6 +1,7 @@
 import "./App.css";
-import Header from "./components/headers/Header";
-import MainContent from "./components/MainContent";
+import Header from "./components/Headers/Header";
+import InputComponent from "./components/Inputs/InputComponent";
+import MainContentCategory from "./components/MainContent/MainContentCategory";
 import TabComponent from "./components/TabComponent";
 import { EXAMPLES, myData } from "./data/data";
 import Exercise02 from "./exercise02/Exercise02";
@@ -10,14 +11,10 @@ function App() {
     <>
       <Header />
       <main>
-        <section id="core-concepts">
-          <h2>Khái niệm chính trong React</h2>
-          <ul>
-            {myData.map((item) => (
-              <MainContent key={item.id} {...item} />
-            ))}
-          </ul>
-        </section>
+        <MainContentCategory
+          title="Khái niệm chính trong React"
+          data={myData}
+        />
 
         <div className="ticks"></div>
         <TabComponent data={EXAMPLES} />
@@ -26,6 +23,8 @@ function App() {
         <Exercise02 />
 
         <div className="ticks"></div>
+        <InputComponent />
+
         <section id="spacer"></section>
       </main>
     </>

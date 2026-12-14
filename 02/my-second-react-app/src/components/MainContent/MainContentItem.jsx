@@ -1,12 +1,12 @@
 import PropTypes from "prop-types";
 
-MainContent.propTypes = {
+MainContentItem.propTypes = {
   image: PropTypes.string.isRequired,
   title: PropTypes.string.isRequired,
   desc: PropTypes.string,
 };
 
-function MainContent({ title, desc, image }) {
+function MainContentItem({ title, desc, image }) {
   return (
     <li>
       <img src={image} alt={title} />
@@ -16,4 +16,4 @@ function MainContent({ title, desc, image }) {
   );
 }
 
-export default MainContent;
+export default MainContentItem;
